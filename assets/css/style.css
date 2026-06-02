@@ -1,0 +1,9 @@
+body {
+    background: #f8f9fa;
+}
+.card-title {
+    margin-bottom: 0.75rem;
+}
+.table td, .table th {
+    vertical-align: middle;
+}
